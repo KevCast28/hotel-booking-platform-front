@@ -1,0 +1,9 @@
+<h1>Users</h1>
+
+<div *ngFor="let user of users" class="user-card">
+  <h3>{{user.firstName}} {{user.lastName}}</h3>
+
+  <p>Email: {{user.email}}</p>
+
+  <p>Role: {{user.userRole}}</p>
+</div>
